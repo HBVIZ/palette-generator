@@ -6,7 +6,11 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build": "vite build",
+    "build:github": "vite build --outDir docs --base /your-repo-name/",
+    "build:netlify": "vite build --outDir dist --base /",
+    "build:all": "npm run build:github && npm run build:netlify"
   },
   "dependencies": {
     "react": "^18.3.1",
